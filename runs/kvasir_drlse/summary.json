@@ -1,0 +1,24 @@
+{
+  "data_root": "G:\\segmentation_data\\kvasir-seg",
+  "num_cases": 30,
+  "init_mode": "bbox",
+  "max_side": 256,
+  "config": {
+    "iterations": 300,
+    "timestep": 3.0,
+    "mu": 0.04,
+    "lambda_": 5.0,
+    "alpha": -1.5,
+    "epsilon": 1.5,
+    "sigma": 2.5,
+    "c0": 2.0,
+    "edge_weight": 15.0,
+    "use_clahe": true
+  },
+  "mean_metrics": {
+    "dice": 0.7698976514961696,
+    "iou": 0.6384713635463779,
+    "precision": 0.8878725835219156,
+    "recall": 0.729347368048881
+  }
+}
